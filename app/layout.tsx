@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Microagents - Build powerful AI agents",
-  description: "Build powerful AI agents with Radkit SDK for Rust and automate your workflow with Voice AI assistant for Mac",
+  title: "Microagents — Developer tools for AI agents",
+  description: "Microagents, LLC builds developer tools for the age of AI agents, including the Radkit SDK for Rust and a native Voice AI Assistant for macOS.",
 };
 
 export default function RootLayout({
